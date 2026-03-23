@@ -1,0 +1,5 @@
+retailer,product_id,product_name,category,days_on_sale,days_at_reference,severity_score,risk_flags,max_discount_pct
+Retailer A,RET-PROD-010,Ultra Keyboard 238,COMPUTERS,80,17,10,"['Fake Reference Price', 'Extended Sale Period', 'Significant Discount (>30%)']",41.7
+Retailer C,RET-PROD-007,HD Mirrorless Camera 667,Cameras,49,43,10,"['Fake Reference Price', 'Extended Sale Period', 'Significant Discount (>30%)']",44.9
+Retailer D,RET-PROD-024,Advanced Webcam 292,Computing,76,12,9,"['Fake Reference Price', 'Extended Sale Period']",24.2
+Retailer E,RET-PROD-004,Advanced Action Camera 433,Cameras,44,54,6,"['Fake Reference Price', 'Significant Discount (>30%)']",44.2

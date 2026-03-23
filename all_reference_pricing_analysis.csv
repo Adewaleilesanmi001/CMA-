@@ -1,0 +1,25 @@
+retailer,product_id,product_name,category,risk_category,severity_score,days_on_sale,days_at_reference,max_discount_pct
+Retailer A,RET-PROD-001,Wireless Soundbar 494,Audio,Low,1,23,74,35.5
+Retailer A,RET-PROD-002,Compact Headphones 184,Audio,No Risk,0,21,79,18.9
+Retailer A,RET-PROD-010,Ultra Keyboard 238,COMPUTERS,High,10,80,17,41.7
+Retailer A,RET-PROD-021,Compact Keyboard 523,Computing,Low,1,7,83,34.8
+Retailer A,RET-PROD-022,Wireless Soundbar 670,Audio,Low,1,10,85,30.7
+Retailer A,RET-PROD-023,Classic Amplifier 373,Audio,Medium,5,45,44,31.1
+Retailer A,RET-PROD-026,Elite Lens 363,Cameras,No Risk,0,44,47,27.0
+Retailer B,RET-PROD-008,Premium Blender 972,Appliances,Medium,3,7,91,56.9
+Retailer B,RET-PROD-016,HD Webcam 448,Computing,Low,1,10,82,46.0
+Retailer C,RET-PROD-007,HD Mirrorless Camera 667,Cameras,High,10,49,43,44.9
+Retailer C,RET-PROD-014,Compact Smart Display 492,TV,No Risk,0,43,50,28.3
+Retailer C,RET-PROD-015,Compact TV 380,TV,No Risk,0,13,79,25.9
+Retailer C,RET-PROD-020,Classic TV 225,TV,,12,50,47,50.2
+Retailer C,RET-PROD-028,Smart Monitor 831,Computing,Low,1,10,82,37.6
+Retailer D,RET-PROD-005,Compact Kettle 839,Appliances,Low,1,17,76,36.3
+Retailer D,RET-PROD-024,Advanced Webcam 292,Computing,High,9,76,12,24.2
+Retailer D,RET-PROD-025,HD Camera 310,Cameras,Low,1,24,70,48.2
+Retailer D,RET-PROD-027,Classic Soundbar 804,Audio,Medium,4,1,4,29.0
+Retailer E,RET-PROD-004,Advanced Action Camera 433,Cameras,High,6,44,54,44.2
+Retailer E,RET-PROD-009,Wireless Dishwasher 274,Appliances,Low,1,46,48,32.4
+Retailer E,RET-PROD-012,Smart Camera 522,Cameras,Low,1,9,82,49.0
+Retailer E,RET-PROD-017,Compact Humidifier 225,Home,No Risk,0,12,81,25.1
+Retailer E,RET-PROD-018,Ultra Dishwasher 807,Appliances,Low,1,17,72,46.6
+Retailer E,RET-PROD-030,Advanced Dishwasher 244,Appliances,No Risk,0,20,67,26.7

@@ -1,0 +1,6 @@
+retailer,Total_Products,Avg_Severity,Max_Severity,High_Risk_Count
+Retailer C,5,4.6,12,1
+Retailer D,4,3.75,9,1
+Retailer A,7,2.57,10,1
+Retailer B,2,2.0,3,0
+Retailer E,6,1.5,6,1
